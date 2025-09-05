@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Destinations | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+     <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+
+    <!-- Introductory section about Nicaragua -->
+    <section class="intro-nicaragua">
+      <h2>Nicaragua: The Soul of Central America</h2>
+      <p>Adventure in Nicaragua begins with a choice: to explore beyond the ordinary and embrace the unexpected. Whether you're drawn to volcanoes, artisan villages, or tranquil beaches, this country offers more than destinations—it offers transformation.</p>
+
+      <ol>
+        <li><strong>Choose Your Path:</strong> Are you seeking adrenaline, peace, culture, or nature? Nicaragua has it all—volcano hikes, jungle retreats, and coastal escapes.</li>
+        <li><strong>Pick a Region:</strong> Pacific for surf and sunsets, northern highlands for coffee and cloud forests, or the Caribbean for coral reefs and Afro-indigenous rhythms.</li>
+        <li><strong>Travel with Purpose:</strong> Support local guides, stay in eco-lodges, and engage with communities that preserve tradition and protect nature.</li>
+        <li><strong>Pack Light, Stay Open:</strong> Bring essentials, but leave room for discovery. The best moments are often unplanned—a roadside meal, a festival, a waterfall you didn’t expect.</li>
+        <li><strong>Respect the Land:</strong> Follow sustainable practices, learn about ecosystems, and leave every place better than you found it.</li>
+        <li><strong>Stay Curious:</strong> Ask questions, try new flavors, learn local phrases, and let each experience shape your journey.</li>
+      </ol>
+
+      <p>In Nicaragua, adventure isn’t just a destination—it’s a mindset. Every trail, every conversation, every sunrise is an invitation to connect deeply with the land and its people.</p>
+
+      <p>Nicaragua is the largest country in Central America and one of its most captivating. Known as the Land of Lakes and Volcanoes, it offers dramatic landscapes, rich biodiversity, and vibrant cultural traditions that make every visit unforgettable.</p>
+      <p>Travelers discover colonial cities with centuries-old architecture, twin volcanic islands rising from Lake Nicaragua, untouched rainforests, hidden beaches, artisan villages, and festivals bursting with color. It’s a place where every destination holds stories—spoken, sung, and carved into nature.</p>
+      <ul>
+        <li>🌋 <strong>Volcanoes:</strong> 19 total, including Cerro Negro, where visitors can go volcano boarding</li>
+        <li>🏞️ <strong>Natural reserves:</strong> Over 70 protected areas, including Bosawás — the second-largest rainforest in the Americas</li>
+        <li>🏝️ <strong>Coastlines:</strong> Caribbean and Pacific beaches offering diving, surfing, and solitude</li>
+        <li>🎨 <strong>Artisan culture:</strong> Ceramic, leather, textiles, and woodcarving in villages like San Juan de Oriente</li>
+        <li>🎶 <strong>Music & dance:</strong> Traditions like Palo de Mayo, marimba, and street performances full of rhythm</li>
+        <li>🍲 <strong>Traditional cuisine:</strong> Nacatamales, vigorón, gallo pinto, and volcanic-grown coffee</li>
+      </ul>
+      <p>Whether you’re chasing waterfalls, climbing volcanoes, paddling between islets, or sipping cacao with locals—Nicaragua invites you to explore slowly, thoughtfully, and with open eyes. Every step is a discovery. Every encounter, a connection.</p>
+    </section>
+
+    <!-- Destination Cards -->
+    <section class="destino-grid">
+      <article>
+        <img src="imagenes/bosques.jpg" alt="Matagalpa Forests" />
+        <h3>Matagalpa Highlands</h3>
+        <p>Misty mornings, coffee-scented air, and trails that lead to waterfalls humming ancient songs.</p>
+      </article>
+
+      <article>
+        <img src="imagenes/folclore.jpg" alt="Colorful Villages" />
+        <h3>Colorful Villages</h3>
+        <p>Craft traditions, folklore, and vibrant markets await in towns like Catarina and San Juan de Oriente.</p>
+      </article>
+
+      <article>
+        <img src="imagenes/surf.jpg" alt="Hidden Pacific Shores" />
+        <h3>Whispers of the Pacific</h3>
+        <p>Explore silent beaches along the Pacific coast—ideal for solitude, surf, and sunsets.</p>
+      </article>
+
+      <article>
+        <img src="imagenes/gemelos.jpg" alt="Ometepe Island" />
+        <h3>Ometepe’s Twin Giants</h3>
+        <p>Two volcanic giants rising from Lake Nicaragua, rich in mythology and jungle adventure.</p>
+      </article>
+    </section>
+
+    <!-- Explore More CTA -->
+    <section class="explore-cta">
+      <h2>you want to know more?</h2>
+      <p>Dive into experiences that go beyond the postcard. From volcano hikes to artisan workshops, see what makes Nicaragua unforgettable.</p>
+    <center> <button onclick="location.href='History.html'" class="explore-btn">History</button></center>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      document.getElementById('menuNav').classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+      <nav id="menuNav">
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+   <section class="destino-grid">
+      <article >
+     <center>  
+      <h2>Matagalpa</h2>
+      <img src="imagenes\mtg.jpeg" alt="mtg" />
+
+<img src="imagenes/matagalpa.jpg" alt="Matagalpa" />
+      <h2>Brief Historical Overview</h2>
+      
+      <p>Matagalpa, located in the northern highlands of Nicaragua, is known as the “Pearl of the North” and has long been an important cultural and economic hub. Its name comes from the indigenous Matagalpa people, who inhabited the region long before the arrival of the Spanish in the 16th century.
+
+    </p>
+    <p>The city played a significant role during the colonial period and later became a center for coffee production in the 19th century, attracting European immigrants—particularly Germans—who helped develop the coffee industry, which remains vital to the region’s economy today.
+
+    </p>
+    <p>Matagalpa also holds historical importance due to its involvement in Nicaragua’s revolutionary struggles and its legacy of social activism. Surrounded by mountains, rivers, and lush forests, it has become a destination for eco-tourism and rural exploration.
+
+    </p>
+<p>Today, Matagalpa is a vibrant city known for its cool climate, rich agricultural heritage, and strong community spirit, making it a unique blend of tradition, nature, and progress.
+
+</p>
+</article>
+    </section></center>
+
+
+<center><button onclick="location.href='History.html'" class="explore-btn">volver</button></center>
+
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

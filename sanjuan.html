@@ -1,0 +1,56 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+      <nav id="menuNav">
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+   <section class="destino-grid">
+      <article >
+       <center>
+      <h2>San Juan del Sur</h2>
+      <img src="imagenes\sjs.jpg" alt="San Juan del Sur" />
+<img src="imagenes/sanjuan.jpg" alt="San Juan del Sur" />
+      <h2>Brief Historical Overview</h2>
+      <p>San Juan del Sur is a historic fishing village located on Nicaragua’s Pacific coast. It was established in the 19th century and gained prominence during the California Gold Rush, when thousands of American travelers crossed Nicaragua as part of the "Vanderbilt Transit Route" — a key passage between the Atlantic and Pacific Oceans. This made San Juan del Sur an important maritime hub for trade and transport.
+</p>
+    <p>For many years, the town remained rooted in its fishing traditions. However, starting in the 1990s, it began to transform into one of Nicaragua’s most popular tourist destinations, thanks to its stunning beaches, laid-back vibe, and proximity to the Costa Rican border.
+    </p>
+    <p>Today, San Juan del Sur is famous for its surf-friendly waves, vibrant nightlife, and as a gateway to explore nearby beaches and natural reserves.
+</p></article>
+    </section>
+</center>
+   <center><button onclick="location.href='History.html'" class="explore-btn">volver</button></center>
+
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

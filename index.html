@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+</head>
+
+<body>
+ 
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="imagenes/turistico.jpg" alt="Tourism" class="hero-image" />
+    <div class="hero-text">
+      <h2>DISCOVER THE HIDDEN.<br />LIVE THE AUTHENTIC.</h2>
+      <button onclick="location.href='explore mas.html'" class="explore-btn">Explore Now</button>
+    </div>
+  </section>
+
+  <section id="intro" class="intro">
+   <center> <div class="intro-text">
+      <h1>Ready toDiscover the Soul of Central America ?</h1>
+      <p>
+        Nicaragua isn’t just a place — it’s a living, breathing experience. Imagine standing atop fiery volcanoes that whisper ancient secrets, strolling along untouched beaches that sing of freedom, and immersing yourself in a culture so vibrant it dances in every street and smile.
+
+      </p>
+      <p>
+        From colorful colonial towns to breathtaking landscapes that blur the line between dream and reality, Nicaragua invites you to not just visit… but to feel, taste, explore, and truly connect.  
+<p>Come and let Nicaragua move your heart.</p>
+      </p></center>
+      
+
+
+
+
+
+      
+      
+    
+  </section>
+
+  <section class="destinations">
+    <h3>FEATURED DESTINATIONS</h3>
+    <div class="destino-grid">
+      <img src="imagenes/san juan del sur.jpg" alt="San Juan del Sur" />
+      <img src="imagenes/leon.jpg" alt="León" />
+      
+       <img src="imagenes/comunidad.jpg" alt="Community Visit" />
+       <img src="imagenes/laguna de apoyo.jpg" alt="Lagoon Swim" />
+    </div>
+  </section>
+
+  
+
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+    <div class="newsletter">
+      <h4>Newsletter</h4>
+      <input type="email" placeholder="Email address" id="email" />
+      <button onclick="subscribe()">Subscribe</button>
+    </div>
+    <div class="legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Legal Notice</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

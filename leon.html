@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+      <nav id="menuNav">
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+   <section class="destino-grid">
+      <article >
+     <center>  
+      <h2>León</h2>
+      <img src="imagenes\leon.jpg" alt="ln" />
+
+<img src="imagenes\ln1.jpg" alt="León" />
+      <h2>Brief Historical Overview</h2>
+      
+      <p>León is one of Nicaragua’s oldest and most culturally rich cities. Founded in 1524 by Spanish conquistador Francisco Hernández de Córdoba, it originally sat near Lake Managua but was relocated in 1610 after a volcanic eruption and earthquake destroyed the old city.
+</p>
+    <p>Throughout its history, León has been a center of political, intellectual, and religious life in Nicaragua. It served as the capital during various periods and played a key role in the country's independence movements. The city is home to Nicaragua’s oldest university, the National Autonomous University of Nicaragua-León (UNAN-León), founded in 1812.
+
+    </p>
+    <p>León is known for its stunning colonial architecture, vibrant street art, and revolutionary history. The León Cathedral, a UNESCO World Heritage Site, is the largest in Central America and a symbol of the city’s historic importance.
+
+    </p>
+<p>Today, León blends its deep-rooted traditions with a youthful, bohemian energy, making it a must-visit destination for history lovers, students, and travelers alike.
+  
+</p>
+</article>
+    </section></center>
+
+<center><button onclick="location.href='History.html'" class="explore-btn">volver</button></center>
+
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

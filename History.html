@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinations | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+    <nav id="menuNav">
+           <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <section>
+      <h2>Featured Destinations</h2>
+      <p>From volcano trails and colonial cities to untouched beaches and lush reserves—these are some of the most breathtaking and lesser-known destinations in Nicaragua. Choose your next route and dive into the soul of the country.</p>
+    </section>
+
+    <section class="destino-grid">
+      <article ><button onclick="location.href='sanjuan.html'" >
+        <img src="imagenes/sanjuan.jpg" alt="San Juan del Sur" />
+        <h3>San Juan del Sur</h3>
+        <p>A coastal paradise known for its sunsets, waves, and local charm. Perfect for surfing and relaxing.</p>
+      </button></article>
+
+      <article><button onclick="location.href='leon.html'" >
+        <img src="imagenes/leon Jodido.jpg" alt="León" />
+        <h3>León</h3>
+        <p>Historic city with vibrant art, revolutionary heritage, and access to volcano boarding adventures.</p>
+      </article></button>
+
+      <article><button onclick="location.href='matagalpa.html'" >
+        <img src="imagenes/matagalpa.jpg" alt="Matagalpa" />
+        <h3>Matagalpa</h3>
+        <p>Mountain town surrounded by coffee farms and cloud forests—ideal for eco-tourism and hiking.</p>
+      </article></button>
+
+      <article><button onclick="location.href='ometepe.html'" >
+        <img src="imagenes/isla de ometepe.jpg" alt="Ometepe Island" />
+        <h3>Ometepe Island</h3>
+        <p>Two volcanoes, one mystical island. A blend of nature, mythology, and rural life.</p>
+      </article></button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Explore Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+      <nav id="menuNav">
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+   <section class="destino-grid">
+      <article >
+       <center>
+      <h2>Ometepe Island</h2>
+      <img src="imagenes\omt1.jpg" alt="omtp" />
+<img src="imagenes\omt.jpeg" alt="Ometepe Island" />
+      <h2>Brief Historical Overview</h2>
+      <p>Ometepe Island, located in Lake Nicaragua, is one of the country’s most iconic and mystical destinations. Its name comes from the Nahuatl words "ome" (two) and "tepetl" (mountains), referring to the island’s two majestic volcanoes: Concepción and Maderas.
+
+    </p>
+    <p>The island has been inhabited since pre-Columbian times by indigenous peoples who left behind a rich legacy of petroglyphs, ceramics, and mythology. Archaeological findings suggest that Ometepe was an important ceremonial and trade center for ancient civilizations.
+
+    </p>
+    <p>During the Spanish conquest, Ometepe remained somewhat isolated, which helped preserve many of its indigenous traditions. In the 19th and 20th centuries, the island developed an agricultural economy, particularly based on plantains, coffee, and livestock.
+
+    </p>
+    <p>Today, Ometepe is a UNESCO-declared Biosphere Reserve, known for its breathtaking natural beauty, biodiversity, and cultural heritage. It stands as a symbol of harmony between human life and nature, attracting visitors from around the world seeking adventure, tranquility, and a connection with Nicaragua’s ancient roots.
+</p>
+</article>
+    </section>
+</center>
+   <center><button onclick="location.href='History.html'" class="explore-btn">volver</button></center>
+
+
+  <footer class="footer">
+    <div class="legal">
+      <p>&copy; 2025 Explore Nicaragua | All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('btnHamburguesa').addEventListener('click', function () {
+      const menu = document.getElementById('menuNav');
+      menu.classList.toggle('mostrar');
+    });
+  </script>
+
+</body>
+</html>

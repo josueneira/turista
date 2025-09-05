@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+
+    <title>experiences</title>
+    <style>
+    
+
+        .logo {
+            float: left;
+            margin-right: 20px;
+        }
+        .logo {
+            margin-right: 20px;
+        }
+        .logo {
+            float: right;
+            margin-left: 20px;
+        }
+        .logo img {
+            height: 40px;
+        }
+        /* Estilospara el menu */
+        .menu {
+            display: flex;
+            background-color: #333;
+            padding: 200px 0;
+        }
+        .menu ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        .menu li {
+            display: inline;
+            margin-right: 20px; 
+        }
+        .menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        body {
+            background-color: #3c2eb6;
+            color: white;
+        }
+        
+        header {
+            background-color: #ffff;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .carousel {
+            width: 1000px; /* Ancho fijo para el carrusel */
+            overflow: hidden; /* Oculta las imágenes que desborden */
+            white-space: nowrap; /* Evita el salto de línea en el div */
+            position: relative; /* Necesario para posicionar las flechas */
+        }
+        
+        .carousel-prev,
+        .carousel-next {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: rgb(124, 191, 232);
+            font-size: 24px;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 2;
+        }
+        
+        .carousel-prev {
+            left: 10px;
+        }
+        
+        .carousel-next {
+            right: 10px;
+        }
+        
+        .carousel-inner {
+            display: inline-block; /* Hace que las imágenes se muestren en línea */
+        }
+        
+        .carousel img {
+            border: 1px solid rgb(80, 61, 166);
+            margin: 10px;
+            width: 500px;
+            height: 400px;
+        }
+        
+        .text {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    
+</body>
+ <header class="header">
+    <button class="hamburguesa" id="btnHamburguesa">☰</button>
+    <h1 class="logo">EXPLORE <span>NICARAGUA</span></h1>
+
+    <nav id="menuNav">
+      <a href="index.html">Home</a>
+      <a href="sobre nosotros.html">About Us</a>
+      <a href="History.html">History</a>
+      <a href="Experiences.html">Experiences</a>
+      
+    </nav>
+  </header>
+    <header>
+        <h1>ALBUM DE FOTOS</h1>
+    </header>
+    <center>
+    <div class="carousel">
+        <button class="carousel-prev">&#9664;</button>
+        <div class="carousel-inner"> <!-- Nuevo div para agrupar imágenes -->
+            <img src="imagenes/mural.jpg" alt="Imagen 1">
+            <img src="imagenes/playas.jpg" alt="Imagen 2">
+            <img src="imagenes/granada.jpg" alt="Imagen 3">
+            <img src="imagenes/cafe.jpg" alt="Imagen 7">
+            <img src="imagenes/oriente.jpg" alt="Imagen 4">
+            <img src="imagenes/tabla.jpg" alt="Imagen 5">
+            <img src="imagenes/volcan.jpg" alt="Imagen 6">
+            <img src="imagenes/gastronomia.jpg" alt="Imagen 7">
+          <img src="imagenes/senderismo.jpg" alt="Volcano Hiking" />
+           <img src="imagenes\flkr.jpg" alt="Culture" />
+      <img src="imagenes/gastronomia.jpg" alt="Gastronomy" />
+      <img src="imagenes/tradicion .jpg" alt="Tradition" />
+        </div>
+        <button class="carousel-next">&#9654;</button>
+    </div>
+    </center>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const carouselInner = document.querySelector('.carousel-inner');
+            const prevButton = document.querySelector('.carousel-prev');
+            const nextButton = document.querySelector('.carousel-next');
+
+            let currentIndex = 0;
+
+            prevButton.addEventListener('click', function () {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    updateCarousel();
+                }
+            });
+
+            nextButton.addEventListener('click', function () {
+                if (currentIndex < carouselInner.children.length - 1) {
+                    currentIndex++;
+                    updateCarousel();
+                }
+            });
+
+            function updateCarousel() {
+                const translateX = -currentIndex * 500; // Ajusta esto al ancho de tus imágenes
+                carouselInner.style.transform = `translateX(${translateX}px)`;
+            }
+        });
+</script>
+
+ 
+    
+
+</body>
+</html>
